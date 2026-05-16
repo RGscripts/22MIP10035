@@ -1,0 +1,13 @@
+{
+  "name": "campus-hiring-evaluation-backend",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "vehicle": "node vehicle_scheduling/run_vehicle_scheduler.js",
+    "priority": "node notification_app_be/priority_inbox.js",
+    "auth": "node tools/get_auth_token.js",
+    "register": "node tools/register.js",
+    "selftest": "node tools/self_test.js",
+    "server": "node notification_app_be/server.js"
+  }
+}

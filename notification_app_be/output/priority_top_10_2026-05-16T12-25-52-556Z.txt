@@ -1,0 +1,13 @@
+Top 10 priority notifications (type-weight + recency)
+GeneratedAt: 2026-05-16T12:25:52.644Z
+
+Placement	2026-05-16 05:23:17	f3b5fcf2-e836-49a0-a0c3-c175b56cf48c	(score=4778908997000)	Apple Inc. hiring
+Placement	2026-05-16 05:22:22	34c6082d-6e18-40f6-ae73-d89c6cb0e34d	(score=4778908942000)	Visa Inc. hiring
+Placement	2026-05-16 00:22:44	c5b7ea92-d55f-4950-9157-e8fdac8c9efe	(score=4778890964000)	TSMC hiring
+Placement	2026-05-15 17:54:45	750847ef-dc09-4401-8d60-31fa51738dc7	(score=4778867685000)	Broadcom Inc. hiring
+Placement	2026-05-15 14:53:39	e2a08156-11ef-4909-b4cb-9dc7c6580c86	(score=4778856819000)	Alphabet Inc. Class C hiring
+Placement	2026-05-15 14:24:01	526d6ac4-8238-4d27-8775-a8f85dcc674e	(score=4778855041000)	Eli Lilly and Company hiring
+Result	2026-05-16 06:53:50	d7380b87-e877-4057-9925-c752ff9c9876	(score=3778914430000)	end-sem
+Result	2026-05-16 04:52:33	b21724a0-b8b5-49af-ad17-ce59c931fbee	(score=3778907153000)	internal
+Result	2026-05-16 04:22:55	3de90f03-b746-4644-9e60-b630eed12027	(score=3778905375000)	internal
+Result	2026-05-15 23:52:11	d6a8a927-2b29-46af-8975-7ee5b5ab850d	(score=3778889131000)	end-sem
